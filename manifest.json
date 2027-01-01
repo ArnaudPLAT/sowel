@@ -1,0 +1,19 @@
+{
+  "id": "summer-comfort",
+  "type": "recipe",
+  "category": "climate",
+  "name": "Shutters and roof windows",
+  "version": "0.1.0",
+  "description": "Shades each façade from the sun and the heat, airs the house every day with the motorised windows, and cools it with them in summer when it is cooler outside.",
+  "icon": "SunDim",
+  "repo": "ArnaudPLAT/sowel-recipe-summer-comfort",
+  "author": "ArnaudPLAT",
+  "tags": ["shutter", "window", "velux", "cooling", "ventilation", "automation"],
+  "i18n": {
+    "fr": {
+      "name": "Volets et Velux",
+      "description": "Protège chaque façade du soleil et de la chaleur, aère la maison chaque jour avec les fenêtres motorisées, et la rafraîchit en été quand il fait plus frais dehors."
+    }
+  },
+  "sowelVersion": ">=1.109.0"
+}
